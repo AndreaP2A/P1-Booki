@@ -19,9 +19,6 @@
 }
 
 body {
-  /* overflow-x:hidden; */
-  /* margin: 0 auto;
-    justify-content: center; */
   min-width: 375px;
 }
 
@@ -253,6 +250,7 @@ a {
 /* /////////////////////////////////////////////////////////////*/
 /* //////////////// CARDS /////////////// */
 /* /////////////////////////////////////////////////////////////*/
+
 .card {
   background-color: white;
   border-radius: 20px;
@@ -290,7 +288,7 @@ a {
   box-sizing: border-box;
 }
 
-/* ///////// HEBERGEMENTS ///////// */
+/* ///////// "HEBERGEMENTS" ///////// */
 .hebergements {
   padding: 30px;
   width: 65%;
@@ -343,13 +341,13 @@ a {
   gap: 8px;
 }
 
-/* //// Afficher plus //// */
+/* //// "Afficher plus" //// */
 
 .afficher-plus a {
   align-items: center;
 }
 
-/* ///////// POPULAIRES ///////// */
+/* ///////// "POPULAIRES" ///////// */
 .populaires {
   width: 32%;
   padding: 30px;
@@ -368,7 +366,7 @@ a {
   align-self: stretch;
 }
 
-/* //// Populaires cards //// */
+/* //// "Populaires" cards //// */
 
 .populaires-cards {
   display: flex;
@@ -436,7 +434,7 @@ a {
   height: 439px;
 }
 
-/* //// Activites cards //// */
+/* //// "Activites" cards //// */
 .activites-container a {
   display: flex;
   flex: 1 1 0px;
@@ -687,6 +685,7 @@ a {
   }
 }
 
+/* Low resolution small devices (phones, 420px and below) */
 @media (max-width: 420px) {
   .main {
     width: 100%;
