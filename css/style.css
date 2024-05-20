@@ -550,7 +550,7 @@ a {
   }
 
   .activites-container {
-    max-height: 270px;
+    height: 270px;
   }
 
   .activites-container .card {
