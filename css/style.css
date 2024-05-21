@@ -679,6 +679,10 @@ a {
     height: fit-content;
   }
 
+  .activites {
+    padding: 0px 30px 30px 30px;
+  }
+
   .footer {
     flex-direction: column;
     gap: unset;
