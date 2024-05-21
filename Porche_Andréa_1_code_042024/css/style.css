@@ -1,0 +1,697 @@
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// GENERAL /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+* {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+:root {
+  --main-color: #0065fc;
+  --main-bg-color: #f2f2f2;
+  --filter-bg-color: #deebff;
+  --border-color: #d9d9d9;
+  --text: Black;
+  --white: White;
+}
+
+body {
+  min-width: 375px;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0px 50px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.bold {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* //// Icone étoile  //// */
+.fa-solid {
+  color: var(--main-color);
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// HEADER /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 80px;
+  margin-bottom: 30px;
+}
+
+/* //// Logo Booki Accueil //// */
+
+.logo-booki {
+  display: flex;
+  padding: 30px 0px 30px 0px;
+}
+
+.logo-booki img {
+  width: 60px;
+  height: 20px;
+}
+
+/* //// Navbar //// */
+
+.menu-nav {
+  display: flex;
+  align-items: center;
+  gap: 68px;
+}
+
+.menu-nav a {
+  width: 110px;
+  height: 30px;
+  padding-top: 16px;
+  text-align: center;
+}
+
+.menu-nav a:hover {
+  border-top: 2px solid var(--main-color);
+  color: var(--main-color);
+  padding-top: 14px;
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// MAIN CONTENT /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 35px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// SEARCH SECTION /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+/* ///////// INTRODUCTION ///////// */
+.search-section {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.section-title {
+  font-size: 22px;
+}
+
+.headline {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: 8px;
+}
+
+/* ///////// SEARCH BAR ///////// */
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 377px;
+  height: 49px;
+  background-color: var(--white);
+  border: 1px solid var(--main-bg-color);
+  border-radius: 15px;
+}
+
+/* //// Map Icon //// */
+#search-bar-map {
+  min-width: 50px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--main-bg-color);
+  border-radius: 15px 0px 0px 15px;
+  flex: 1 1 auto;
+}
+
+/* //// Search bar Input //// */
+#search-input {
+  width: 197px;
+  height: 100%;
+  background: var(--white);
+  border: none;
+  color: var(--text);
+  text-align: center;
+  flex: 1 1 auto;
+  box-sizing: border-box;
+}
+
+/* //// Search bar button "Rechercher" Desktop //// */
+#search-bar-button {
+  height: 49px;
+  border-radius: 0px 15px 15px 0px;
+  border: 1px solid var(--main-color);
+  color: white;
+  background: var(--main-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 16px;
+  gap: 10px;
+  flex: 1 1 auto;
+  cursor: pointer;
+}
+
+/* //// Search bar button - Glass icon Mobile  //// */
+.search-icon {
+  display: none;
+}
+
+/* ///////// FILTERS SECTION ///////// */
+.filter-section {
+  display: flex;
+  height: 50px;
+  align-items: center;
+  gap: 15px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.filter-container {
+  display: flex;
+  gap: 15px;
+}
+
+/* //// Filter //// */
+.filter {
+  display: flex;
+  height: 50px;
+  padding: 4px 19px;
+  align-items: center;
+  gap: 10px;
+  border-radius: 25px;
+  border: 2px solid var(--border-color);
+}
+
+.filter p {
+  font-size: 0.9rem;
+}
+
+.filter:hover {
+  background-color: var(--filter-bg-color);
+}
+
+.filter i {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+}
+
+/* ///////// INFORMATION LINE ///////// */
+.info-container {
+  display: flex;
+  height: 24px;
+}
+
+.info-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* //// "i" Icon //// */
+.icon-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--main-color);
+  font-weight: 800;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  max-width: 24px;
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// CARDS /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+.card {
+  background-color: white;
+  border-radius: 20px;
+  padding: 5px;
+  filter: drop-shadow(0px 3px 15px rgba(0, 0, 0, 0.1));
+}
+
+.card img {
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 16px;
+}
+
+.euro {
+  font-weight: 700;
+}
+
+.neutral-star {
+  color: var(--main-bg-color);
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// HEBERGEMENTS AND POPULAIRES /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+.hebergements-and-populaires {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hebergements-and-populaires section {
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+/* ///////// "HEBERGEMENTS" ///////// */
+.hebergements {
+  padding: 30px;
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: var(--main-bg-color);
+}
+
+/* //// Hebergements cards //// */
+.hebergements-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 29px;
+  justify-content: space-between;
+  background-color: var(--main-bg-color);
+}
+
+.hebergements-cards a {
+  flex: 1 1 0;
+}
+
+.hebergements-cards .card {
+  display: flex;
+  flex-direction: column;
+  min-width: 250px;
+  gap: 4px;
+  padding-bottom: 15px;
+}
+
+.hebergements-cards img {
+  width: 100%;
+  height: 124px;
+  border-radius: 20px 20px 0px 0px;
+  border: 1px solid var(--white);
+}
+
+.hebergements-cards .card-content {
+  display: flex;
+  width: 100%;
+  padding: 0px 15px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hebergements-cards .card-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* //// "Afficher plus" //// */
+
+.afficher-plus a {
+  align-items: center;
+}
+
+/* ///////// "POPULAIRES" ///////// */
+.populaires {
+  width: 32%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  align-self: stretch;
+  background-color: var(--main-bg-color);
+}
+
+.populaires-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+}
+
+/* //// "Populaires" cards //// */
+
+.populaires-cards {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 30px;
+  align-items: stretch;
+  justify-content: space-between;
+}
+
+.populaires-cards a {
+  flex: 1 0 0px;
+}
+
+.populaires-cards .card {
+  display: flex;
+  height: 100%;
+}
+
+.populaires-cards img {
+  width: 33%;
+  max-height: 146px;
+  min-height: 100%;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.populaires-cards .card-content {
+  width: 67%;
+  padding-left: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.populaires-cards .card-title {
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+.populaires-cards .card-subtitle {
+  margin: 0;
+}
+
+.populaires-cards .card-rating {
+  margin-bottom: 5px;
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// ACTIVITES /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+.activites {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 30px;
+  gap: 30px;
+}
+
+.activites-container {
+  display: flex;
+  gap: 30px;
+  height: 439px;
+}
+
+/* //// "Activites" cards //// */
+.activites-container a {
+  display: flex;
+  flex: 1 1 0px;
+}
+
+.activites .card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 0;
+  padding: 0;
+}
+
+.activites img {
+  width: 100%;
+  height: 380px;
+  border-radius: 20px 20px 0px 0px;
+  overflow: hidden;
+}
+
+.activites h3 {
+  padding: 20px 19px;
+  align-content: center;
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* //////////////// FOOTER /////////////// */
+/* /////////////////////////////////////////////////////////////*/
+
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.footer-column {
+  display: flex;
+  padding: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  flex: 1 0 0;
+  align-self: stretch;
+}
+
+.footer ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* /////////////////////////////////////////////////////////////*/
+/* /////////////////////////////////////////////////////////////*/
+/* ////////////////////// RESPONSIVE ////////////////////////// */
+/* /////////////////////////////////////////////////////////////*/
+/* /////////////////////////////////////////////////////////////*/
+
+/****** Media queries ***********/
+
+/* Medium devices (tablets, less/equal than 1024px) */
+@media (max-width: 1024px) {
+  .filter-section {
+    flex-direction: column;
+    align-items: flex-start;
+    height: fit-content;
+  }
+
+  .hebergements-and-populaires {
+    flex-direction: column;
+  }
+
+  .hebergements {
+    width: 100%;
+  }
+
+  .hebergements-cards {
+    justify-content: space-between;
+  }
+
+  .populaires {
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .populaires-cards {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .populaires-cards a {
+    width: 30%;
+    flex: 1 1 0px;
+  }
+
+  .populaires-cards .card-title {
+    font-size: 14px;
+  }
+
+  .populaires-cards .card-subtitle {
+    font-size: 13px;
+  }
+
+  .activites-container {
+    height: 270px;
+  }
+
+  .activites-container .card {
+    height: 270px;
+  }
+
+  .activites img {
+    height: 200px;
+  }
+
+  .activites h3 {
+    height: 70px;
+  }
+}
+
+/* Small devices (phones, 768px and below) */
+@media (max-width: 768px) {
+  .main-container {
+    padding: 0;
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  .menu-nav {
+    width: 100%;
+    gap: 0;
+    height: 36px;
+  }
+
+  .menu-nav a {
+    border-bottom: 2px solid var(--border-color);
+    width: 100%;
+    height: 100%;
+    padding: 0;
+  }
+
+  .menu-nav a:hover {
+    border-top: none;
+    border-bottom: 2px solid var(--main-color);
+    color: var(--main-color);
+    padding-top: 0;
+  }
+
+  .search-section {
+    padding: 0px 20px;
+    max-width: 100%;
+  }
+
+  .desktop-text {
+    display: none;
+  }
+
+  .search-icon {
+    display: inline-block;
+  }
+
+  .search-bar {
+    justify-content: center;
+    align-self: stretch;
+    border: 1px solid var(--main-bg-color);
+    max-width: 100%;
+  }
+
+  .search-bar-text {
+    justify-content: center;
+  }
+
+  #search-bar-button {
+    height: 49px;
+    width: 34px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  }
+
+  .filter-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .filter-container {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .filter {
+    min-width: 160px;
+    min-height: 50px;
+  }
+
+  .hebergements-and-populaires {
+    flex-direction: column-reverse;
+  }
+
+  .hebergements-and-populaires section {
+    border-radius: 0px;
+  }
+
+  .hebergements {
+    padding: 20px;
+    background-color: var(--white);
+  }
+
+  .populaires {
+    padding: 30px 20px;
+    background-color: var(--main-bg-color);
+    margin: 0;
+  }
+
+  .populaires-cards {
+    flex-direction: column;
+  }
+
+  .populaires-cards a {
+    width: 100%;
+  }
+
+  .populaires-cards .card {
+    height: 146px;
+  }
+
+  .hebergements-cards a {
+    min-width: 100%;
+  }
+
+  .activites-container {
+    flex-direction: column;
+    gap: 15px;
+    height: fit-content;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: unset;
+  }
+}
+
+/* Low resolution small devices (phones, 420px and below) */
+@media (max-width: 420px) {
+  .main {
+    width: 100%;
+  }
+
+  .filter {
+    width: 160px;
+  }
+}
