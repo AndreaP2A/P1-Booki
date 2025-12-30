@@ -36,16 +36,7 @@ Le projet a été pensé pour offrir une expérience optimale, que vous consulti
 
 ---
 
-## 🖼️ Aperçu des Maquettes
-Voici les designs originaux qui ont servi de base à l'intégration :
-
-| Desktop | Mobile |
-| :---: | :---: |
-| ![Desktop](Maquette%20desktop.png) | ![Mobile](Maquette%20mobile.png) |
-
----
-
-## 🚀 Installation et Utilisation
+##  Installation et Utilisation
 
 ### Prérequis
 *   Un navigateur web moderne (Chrome, Firefox, Safari, Edge).
