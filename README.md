@@ -71,12 +71,6 @@ L'organisation est simple et efficace pour un projet statique :
 
 ---
 
-## 🌐 Aperçu en ligne
-Le projet est accessible en ligne via GitHub Pages :
-👉 **[Consulter la démo Booki](https://andreap2a.github.io/Booki/)**
-
----
-
 ## 👨‍💻 Auteur
 **Andréa PORCHE**
 
